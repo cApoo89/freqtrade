@@ -2,6 +2,10 @@
 
 [![Deploy to Railway](https://railway.app/button.svg)](https://railway.com/deploy/freqtrade)
 
+![FreqUI trading interface](assets/screenshot.png)
+
+*Screenshot from the upstream Freqtrade project (FreqUI).*
+
 > ⚠️ **Trading involves risk.** Freqtrade is educational software — always start in dry-run (paper trading) mode, which is the default in this template. Use at your own risk.
 
 Freqtrade is a free, open source crypto trading bot written in Python supporting all major exchanges, controllable via a built-in web UI (FreqUI), REST API, or Telegram. This template deploys the official pinned Docker image (`freqtradeorg/freqtrade:2026.8`) pre-configured for Railway: FreqUI enabled on port 8080, persistent storage for strategies and databases, and safe dry-run defaults.
