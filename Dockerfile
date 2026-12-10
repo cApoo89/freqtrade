@@ -18,6 +18,7 @@ ENV FREQTRADE__API_SERVER__ENABLED=true \
 
 COPY entrypoint.sh /usr/local/bin/entrypoint.sh
 COPY config-default.json /freqtrade/config-default.json
+COPY ShortTermEMA.py /freqtrade/custom_strategies/ShortTermEMA.py
 RUN chmod +x /usr/local/bin/entrypoint.sh
 
 EXPOSE 8080
